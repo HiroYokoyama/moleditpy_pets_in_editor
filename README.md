@@ -7,7 +7,7 @@
 
 Repo: [https://github.com/HiroYokoyama/moleditpy_pets_in_editor](https://github.com/HiroYokoyama/moleditpy_pets_in_editor)
 
-A MoleditPy 4.x plugin that displays a Codex-compatible animated pet across the
+A MoleditPy 5.x plugin that displays a Codex-compatible animated pet across the
 whole application window. The overlay is transparent to mouse input and does
 not modify molecular data.
 
@@ -17,7 +17,7 @@ not modify molecular data.
 - All commands live under `Plugins → Pets in Editor → …`.
 - **Settings** combines pet selection, visibility, size, movement speed, and activity level with an animated preview and a Reset button. Save applies changes; Cancel keeps your current settings.
 - Pet visibility is controlled by `Toggle Pet Visibility`; no toolbar button is added.
-- The overlay is registered with MoleditPy's window registry, so `Reload All Plugins` does not duplicate pets.
+- The overlay is registered with MoleditPy's window registry, so `Reload Plugins` (in Plugin Manager) does not duplicate pets.
 - Codex `pet.json` packages.
 - PNG and WebP sprite sheets.
 - Standard 1536x1872 (8x9, 192x208 cells) layout.
@@ -45,6 +45,7 @@ moleditpy_pets_in_editor/
 │   ├── animation.py
 │   ├── overlay.py
 │   ├── pet_loader.py
+│   ├── preferences.py
 │   └── settings.py
 ├── tests/
 ├── LICENSE
